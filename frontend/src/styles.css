@@ -156,7 +156,6 @@ h1, h2, h3, h4, p { margin: 0; }
 }
 .brand { padding: 0 8px; }
 .brand strong { display: block; font-size: 17px; font-weight: 700; letter-spacing: -.015em; line-height: 1.2; }
-.brand span { display: block; margin-top: 3px; color: var(--ink-3); font-size: var(--text-sm); }
 
 .sidebar-section { display: flex; flex-direction: column; gap: 6px; }
 .sidebar-heading { display: flex; align-items: center; justify-content: space-between; padding: 0 4px 0 8px; }

@@ -911,7 +911,6 @@ export default function App() {
         <aside className="sidebar">
           <div className="brand">
             <strong>Choreo MCP Playground</strong>
-            <span>for the Ballerina MCP client</span>
           </div>
 
           <div className="sidebar-section">
@@ -1190,7 +1189,7 @@ function ConnectionPanel({
       <form className="setup-card" onSubmit={onSubmit}>
         <div className="form-section-heading">
           <h3>Server</h3>
-          <p>The MCP endpoint the Ballerina client connects to.</p>
+          <p>The MCP endpoint to connect to.</p>
         </div>
         <div className="field-grid two-one">
           <label className="field">
